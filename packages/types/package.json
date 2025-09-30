@@ -1,0 +1,32 @@
+{
+  "name": "@athlon/types",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "MIT",
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "lint": "eslint",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@athlon/eslint-config": "workspace:*",
+    "@athlon/tsconfig": "workspace:*",
+    "@types/node": "^24.1.0",
+    "eslint": "catalog:",
+    "react": "catalog:react19",
+    "ts-node": "^10.9.2",
+    "typescript": "catalog:"
+  },
+  "peerDependencies": {
+    "zod": "catalog:"
+  }
+}

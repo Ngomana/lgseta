@@ -1,0 +1,48 @@
+{
+  "name": "helpdesk",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "start": "turbo run start",
+    "db:push": "turbo -F @athlon/db push",
+    "db:studio": "turbo -F @athlon/db studio",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "check-types": "turbo run check-types"
+  },
+  "devDependencies": {
+    "@athlon/eslint-config": "workspace:*",
+    "@types/jsonwebtoken": "^9.0.10",
+    "next": "^15.4.1",
+    "react-icons": "^5.5.0",
+    "turbo": "^2.5.3"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@athlon/auth": "workspace:^",
+    "drizzle-orm": "^0.43.1",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "eslint": "^9.27.0",
+      "tailwindcss": "^3.4.17",
+      "typescript": "5.8.2",
+      "zod": "^3.25.24",
+      "@tanstack/react-query": "5.80.3",
+      "@trpc/react-query": "11.4.3",
+      "@trpc/server": "11.4.3",
+      "@trpc/client": "11.4.3",
+      "@trpc/tanstack-react-query": "11.4.3",
+      "react": "19.1.0",
+      "react-dom": "19.1.0",
+      "@types/react": "19.1.0",
+      "@types/react-dom": "19.1.1"
+    }
+  }
+}

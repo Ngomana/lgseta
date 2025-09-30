@@ -1,0 +1,72 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "globalDependencies": ["**/.env*"],
+  "ui": "tui",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["$TURBO_DEFAULT$", ".env*"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "lint": {
+      "dependsOn": ["^lint"]
+    },
+    "check-types": {
+      "dependsOn": ["^check-types"]
+    },
+    "start": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "persistent": true
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    }
+  },
+  "globalEnv": [
+    "DB_HOST",
+    "DB_PORT",
+    "DB_USER",
+    "DB_PASSWORD",
+    "COUCHDB_URL",
+    "LOCAL_SERVER",
+    "DB_NAME",
+    "DATABASE_URL",
+    "REDIS_HOST",
+    "REDIS_PORT",
+    "REDIS_PASSWORD",
+    "REDIS_USER",
+    "NODE_ENV",
+    "NEXT_PUBLIC_USERDB_PREFIX",
+    "NEXT_PUBLIC_SERVER",
+    "NEXT_PUBLIC_ISSUER",
+    "NEXT_PUBLIC_AUDIENCE",
+    "JWT_ACCESS_SECRET_TOKEN",
+    "JWT_REFRESH_SECRET_TOKEN",
+    "COUCHDB_SERVER",
+    "COUCHDB_SERVER_ADMIN",
+    "PRODUCTION_SERVER",
+    "LOCAL_SERVER",
+    "NODE_ENV",
+    "NEXT_PUBLIC_USERDB_PREFIX",
+    "NEXT_PUBLIC_SERVER",
+    "NEXT_PUBLIC_ISSUER",
+    "NEXT_PUBLIC_AUDIENCE",
+    "JWT_ACCESS_SECRET_TOKEN",
+    "JWT_REFRESH_SECRET_TOKEN",
+    "COUCHDB_SERVER",
+    "COUCHDB_SERVER_ADMIN",
+    "PRODUCTION_SERVER",
+    "LOCAL_SERVER",
+    "POSTGRES_URL"
+  ],
+  "globalPassThroughEnv": [
+    "NODE_ENV",
+    "CI",
+    "VERCEL",
+    "VERCEL_ENV",
+    "VERCEL_URL",
+    "npm_lifecycle_event"
+  ]
+}

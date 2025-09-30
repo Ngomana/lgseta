@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "@athlon/tsconfig/internal-package.json",
+  "compilerOptions": {
+    "declaration": true, // generate .d.ts declaration files for types and constants
+    "declarationMap": true, // generate sourcemaps for declarations
+    "emitDeclarationOnly": true, // only emit declarations, no JavaScript output
+    "noEmit": false, // enable emitting (overrides base noEmit:true)
+    "outDir": "./dist", // emit to dist directory
+    "module": "ESNext", // support ES modules for exports
+    "target": "ES2022", // keep target consistent with base config
+    "moduleResolution": "bundler", // use bundler resolution strategy
+    "skipLibCheck": true, // speed up build by skipping type checks of dependencies
+    "strict": true, // maintain strict type checks
+    "isolatedModules": true, // needed for isolated transpilation like ts-node or Babel
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"], // include your source files here
+  "exclude": ["node_modules", "dist", "build"]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@athlon/tailwind",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./web": "./web.ts",
+    "./native": "./native.ts"
+  },
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo node_modules",
+    "format": "prettier --check . --ignore-path ../../.gitignore",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "tailwindcss": "catalog:",
+    "postcss": "8.5.3",
+    "tailwindcss-animate": "1.0.7"
+  },
+  "devDependencies": {
+    "@athlon/eslint-config": "workspace:*",
+    "@athlon/tsconfig": "workspace:*",
+    "@types/node": "^22.15.3",
+    "eslint": "catalog:",
+    "typescript": "catalog:"
+  }
+}
